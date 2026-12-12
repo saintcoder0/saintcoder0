@@ -1,115 +1,28 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · saintcoder0</sub></p>
-<h1>Saintcoder</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Doing major in computer science and engineering. Currently learn about the ai/ml and data science. I am person of the multiply interest.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in VADODARA</sub></p>
-<p><a href="https://github.com/saintcoder0">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/128827176?u=5bfcabf981135a9bce38bac7ea6fba7dde3b20e1&amp;v=4" width="180" alt="Saintcoder GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · Jupyter Notebook · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>30 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>92 contributions · 30 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Doing major in computer science and engineering. Currently learn about the ai/ml and data science. I am person of the multiply interest.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>30</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>92</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=saintcoder0"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Saintcoder GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&repos=saintcoder0%2FDscribe-backend%2Csaintcoder0%2FDscribe-frontend%2Csaintcoder0%2FTensorTonic-Solutions%2Csaintcoder0%2Ffashionmnist&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&repos=saintcoder0%2FDscribe-backend%2Csaintcoder0%2FDscribe-frontend%2Csaintcoder0%2FTensorTonic-Solutions%2Csaintcoder0%2Ffashionmnist&v=recruiter-projects-1&mode=dark" width="100%" alt="Saintcoder selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=saintcoder0&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=saintcoder0&mode=dark&v=2026-11-11" width="100%" alt="Saintcoder's repositories as a metro map, one line per language" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/saintcoder0/Dscribe-backend">Dscribe-backend</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/saintcoder0/Dscribe-backend">Read the repository →</a></p>
-</td>
-</tr>
-</table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/saintcoder0/Dscribe-frontend">Dscribe-frontend</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/saintcoder0/TensorTonic-Solutions">TensorTonic-Solutions</a></h3><p>My solutions to TensorTonic problems</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/saintcoder0/fashionmnist">fashionmnist</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<h2>Technical toolkit</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Saintcoder technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=saintcoder0&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=saintcoder0&mode=dark&v=2026-11-11" width="100%" alt="About Saintcoder: Doing major in computer science and engineering. Currently learn about the ai/ml and data science. I am person of the multiply interest" />
 </picture>
-</p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>50% of public code</sub></td>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>28% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+<a href="https://github.com/saintcoder0/Dscribe-backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=0&r=Dscribe-backend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=0&r=Dscribe-backend&mode=dark&v=2026-11-11" width="49%" alt="Dscribe-backend: " /></picture></a> <a href="https://github.com/saintcoder0/Dscribe-frontend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=1&r=Dscribe-frontend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=1&r=Dscribe-frontend&mode=dark&v=2026-11-11" width="49%" alt="Dscribe-frontend: " /></picture></a>
+<a href="https://github.com/saintcoder0/TensorTonic-Solutions"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=2&r=TensorTonic-Solutions&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=2&r=TensorTonic-Solutions&mode=dark&v=2026-11-11" width="49%" alt="TensorTonic-Solutions: My solutions to TensorTonic problems" /></picture></a> <a href="https://github.com/saintcoder0/fashionmnist"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=3&r=fashionmnist&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saintcoder0&i=3&r=fashionmnist&mode=dark&v=2026-11-11" width="49%" alt="fashionmnist: " /></picture></a>
 
-<h2>Consistency signal</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=saintcoder0&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128827176%3Fu%3D5bfcabf981135a9bce38bac7ea6fba7dde3b20e1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Saintcoder contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=saintcoder0&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=saintcoder0&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Jupyter Notebook, Python, JavaScript, CSS, HTML" />
 </picture>
-</p>
 
-<hr />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=saintcoder0&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=saintcoder0&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/saintcoder0">GitHub</a></td>
-</tr>
-</table>
+<a href="https://github.com/saintcoder0">GitHub</a>
 
-<p align="center"><sub>Saintcoder · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=saintcoder0">GitSkins</a></sub></p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
